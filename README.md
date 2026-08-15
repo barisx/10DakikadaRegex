@@ -1,4 +1,5 @@
 
+
 # 10 Dakikada Regex
 ___
 
@@ -129,4 +130,4 @@ Bitti.
 
 **Kaynak:** https://regexr.com/
 
-Proje Github: https://github.com/gskinner/regexr/
+Proje GitHub: https://github.com/gskinner/regexr/
